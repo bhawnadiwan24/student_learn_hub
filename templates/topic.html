@@ -1,0 +1,19 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Topic</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
+</head>
+<body>
+
+<div class="container">
+    <h1>{{ topic.upper() }} Topic</h1>
+
+    <p>Learn basics of {{ topic }}</p>
+
+    <a href="/" class="btn">Back</a>
+    <a href="/quiz/{{ topic }}" class="btn">Start Quiz</a>
+</div>
+
+</body>
+</html>
